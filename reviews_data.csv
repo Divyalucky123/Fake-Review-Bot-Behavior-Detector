@@ -1,0 +1,8 @@
+review_id,user_id,product_id,rating,review_text,timestamp,ip_address
+101,U1,P500,5,Best product ever must buy!,2026-12-18 10:01:05,192.168.1.10
+102,U2,P500,5,Best product ever must buy!,2026-12-18 10:01:08,192.168.1.10
+103,U3,P500,5,Best product ever must buy!,2026-12-18 10:01:12,192.168.1.10
+104,U4,P500,4,Good quality battery life is decent.,2026-12-18 11:15:20,192.168.1.45
+105,U5,P500,2,Not worth the price heating issue.,2026-12-18 12:30:00,192.168.1.88
+106,U6,P500,5,Awesome item super fast delivery!,2026-12-18 14:05:10,192.168.1.10
+107,U7,P500,1,Stopped working after two days.,2026-12-18 16:45:30,192.168.1.99
